@@ -21,7 +21,14 @@ $('#dim').onclick=$('#cl').onclick=shut;
 // ayam
 let st;$('#bird').onclick=e=>{burst(e.clientX,e.clientY,'❤');$('#say').classList.add('on');clearTimeout(st);st=setTimeout(()=>$('#say').classList.remove('on'),2200)};
 // ucapan
-const WS=["Semoga hatimu hangat sepanjang musim hujan dan dingin ini.","Semoga rezekimu sederas hujan, tapi nggak bikin banjir.","Semoga 2027 jadi tahun yang ramah buat kamu.","Semoga tiap capekmu ada hasilnya.","Semoga kamu selalu punya alasan buat ketawa.","Terima kasih sudah jadi temanku. Beneran."];let wi=Math.floor(Math.random()*WS.length);
+const WS=[
+"“Aku mengucap syukur kepada Allahku setiap kali aku mengingat kamu.” — Filipi 1:3",
+"May the love of Christ fill your heart today and always.",
+"May you never forget how loved you are by God.",
+"So grateful to God for having you in my life.",
+"May 2027 be gentle with your heart, generous with its blessings, and guided by God's perfect timing.",
+"“Serahkanlah hidupmu kepada Tuhan dan percayalah kepada-Nya, dan Ia akan bertindak.” — Mazmur 37:5"
+];let wi=Math.floor(Math.random()*WS.length);
 $('#pick').onclick=()=>{const c=$('#wc');c.textContent=WS[wi++%WS.length];c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')};
 // memory
 const E=['🎄','🎁','⛄','🔔','⭐','🦌'];let first=null,lock=false,mv=0,ok=0;
@@ -31,6 +38,6 @@ $('#mv').textContent='langkah: 0';$('#win').textContent='';
 $$('.m').forEach(b=>b.onclick=()=>{if(lock||b.classList.contains('f'))return;b.classList.add('f');
 if(!first){first=b;return}
 mv++;$('#mv').textContent='langkah: '+mv;const a=first;
-if(a.querySelector('.b').textContent==b.querySelector('.b').textContent){first=null;if(++ok==6)$('#win').textContent=`Cocok semua dalam ${mv} langkah! Merry Christmas, Solasta 🎉`}
+if(a.querySelector('.b').textContent==b.querySelector('.b').textContent){first=null;if(++ok==6)$('#win').textContent=`Cocok semua dalam ${mv} langkah! Merry Christmas, temanku 🎉`}
 else{lock=true;setTimeout(()=>{a.classList.remove('f');b.classList.remove('f');first=null;lock=false},800)}})}
 $('#again').onclick=mem;mem();
