@@ -1,26 +1,24 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Merry Christmas, Temanku</title>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Caveat:wght@500;700&family=Caveat+Brush&display=swap" rel="stylesheet">
+<title>Pohon kecil buat kamu</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,400;1,500&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+#form{display:flex;flex-direction:column;align-items:center;gap:12px}
+#nama{width:min(260px,75vw);padding:12px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.95);color:#222;font:16px Kalam,cursive;text-align:center}
+.nm{overflow-wrap:anywhere}
+</style>
 </head><body>
 <canvas id="snow"></canvas>
 <audio id="bgm" src="music/lagu.mp3" loop preload="auto"></audio>
-<div id="gate"><div class="sc">Shalom!</div><h1>Selamat<br>hari Natal!</h1><button id="open">buka</button></div>
+<div id="gate"><h1 class="serif">Hai, kamu!</h1><p>ada pohon yang punya hadiah buat kamu.<br>tapi kenalan dulu, nama kamu siapa?</p>
+<form id="form"><input id="nama" type="text" placeholder="tulis namamu" maxlength="20" autocomplete="off" required aria-label="nama kamu"><button id="open" type="submit">ketuk untuk masuk ✦</button></form></div>
 <button id="mu" aria-label="musik"></button>
-<div id="stage">
-<button class="hs" data-v="letter" style="left:11%;top:69.5%;width:19%;height:11%"></button>
-<button class="hs" data-v="game" style="left:32%;top:68%;width:15%;height:8.5%"></button>
-<button class="hs" data-v="wish" style="left:53.5%;top:57.5%;width:24%;height:16%"></button>
-<button class="hs" id="bird" style="left:46%;top:14.5%;width:21%;height:8%"></button>
-<span class="lb" style="left:20%;top:70%">surat</span><span class="lb" style="left:39.5%;top:68.5%">main yuk</span><span class="lb" style="left:65.5%;top:58%">ucapan</span>
-<div id="say">kok kok! Selamat Natal, temanku!</div>
-<div class="to"><b>untuk temanku terkasih</b><small>ketuk hadiah &amp; rumahnya ✦</small></div>
-<div id="dim"></div>
-<div id="sheet"><button id="cl" aria-label="tutup">×</button>
-<div class="v" id="v-letter"><h2>Satu surat kecil</h2><div class="ltr"><p>Merry Christmas, teman-temanku yang akuu sayangiii. Selamat merayakan kelahiran Tuhan kita! Kiranya kasih, damai sejahtera &amp; sukacita selalu bersama kita.</p><p>Seperti Allah yang selalu hadir bersama kita, kiranya kita juga hadir untuk satu sama lain &amp; sesama kita.</p><p>Di tahun baru nanti, tetap semangat melayani &amp; menjalani panggilan Tuhann ya, God be with you guyss, i love you.</p><p class="big">— With love, Maureen.</p></div></div>
-<div class="v" id="v-game"><h2>Cocokkan pasangannya</h2><p style="font-size:.9em">Buka dua kartu, cari yang kembar.</p><div id="grid"></div><div id="win"></div><small id="mv">langkah: 0</small><br><button class="pk" id="again">acak ulang</button></div>
-<div class="v" id="v-wish"><h2>Ucapan dari rumah kecil</h2><div id="wc">ketuk tombolnya ya</div><button class="pk" id="pick">ambil ucapan</button></div>
-</div></div>
+<div id="hud">🎅 cari Santa · 0 ketukan</div>
+<header><h1 class="serif">Selamat Natal,<br><span class="nm">kamu</span>.</h1><p>Tiap hiasan di pohon ini ada isinya. Ketuk yang <b>berkilau</b>. Oh ya, Santa lagi ngumpet di salah satunya.</p></header>
+<div id="scene"></div>
+<p class="foot">gambar dihias dengan sepenuh hati ✦<br>sampai ketemu di Natal berikutnya</p>
+<div id="ov"></div>
+<div id="tag"><span class="hole"></span><button id="x" aria-label="tutup">×</button><div id="tc"></div></div>
 <script src="script.js"></script></body></html>
