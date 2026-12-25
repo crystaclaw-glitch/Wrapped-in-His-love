@@ -46,4 +46,4 @@ body::before{content:"";position:fixed;inset:0;background:url(assets/paper.jpg) 
 #wc{min-height:5em;margin:.7em 0;padding:.9em;background:#fff;border-radius:1em;border:.15em dashed #e8a53a;font-size:1.1em;display:flex;align-items:center;justify-content:center}
 #wc.pop{animation:pp .5s}@keyframes pp{40%{transform:scale(1.07) rotate(-2deg)}}
 #mu{right:10px;top:calc(10px + env(safe-area-inset-top,0px));width:42px;height:42px;border-radius:50%;background:#fbefd2;border:3px dotted #e8a53a;color:#c0392b;font-size:18px}
-#mu::before{content:"♪"}.mute #mu{opacity:.5}.mute #mu::before{content:"✕"}.playing:not(.mute) #mu{animation:spin 6s linear infinite}
+#mu::before{content:"♪"}.mute #mu{opacity:.5}.mute #mu::before{content:"✕"}.playing:not(.mute) #mu{animation:spin 6s linear infinite}#nf{display:flex;flex-direction:column;align-items:center;gap:8px}#nm{font:inherit;font-size:18px;text-align:center;width:220px;padding:.55em 1em;border-radius:2em;border:3px dotted #e8a53a;background:#fbefd2;color:#2c5a3f;outline:none}
