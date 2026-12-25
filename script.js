@@ -10,7 +10,8 @@ const audio=$('#bgm');let mute=false;
 function startMusic(){audio.volume=.5;audio.play().then(()=>document.body.classList.add('playing')).catch(()=>{})}
 $('#mu').onclick=()=>{mute=!mute;audio.muted=mute;document.body.classList.toggle('mute',mute)};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause();else if($('#gate').classList.contains('gone')&&!mute)audio.play().catch(()=>{})});
-$('#open').onclick=()=>{$('#gate').classList.add('gone');startMusic();document.body.classList.add('in');if(typeof onOpen=='function')onOpen()};
+let nama='temanku';
+$('#nf').onsubmit=e=>{e.preventDefault();const v=$('#nm').value.trim();if(v){nama=v;$$('.nama').forEach(x=>x.textContent=v)}$('#nm').blur();$('#gate').classList.add('gone');startMusic();document.body.classList.add('in');if(typeof onOpen=='function')onOpen()};
 // percikan bintang
 function burst(x,y,ch='✦'){for(let k=0;k<9;k++){const s=document.createElement('span');s.className='bt';s.textContent=ch;s.style.left=x+'px';s.style.top=y+'px';const a=Math.random()*6.28,r=40+Math.random()*55;s.style.setProperty('--x',Math.cos(a)*r+'px');s.style.setProperty('--y',Math.sin(a)*r+'px');document.body.append(s);setTimeout(()=>s.remove(),900)}}
 const SH=$('#sheet');
@@ -38,6 +39,6 @@ $('#mv').textContent='langkah: 0';$('#win').textContent='';
 $$('.m').forEach(b=>b.onclick=()=>{if(lock||b.classList.contains('f'))return;b.classList.add('f');
 if(!first){first=b;return}
 mv++;$('#mv').textContent='langkah: '+mv;const a=first;
-if(a.querySelector('.b').textContent==b.querySelector('.b').textContent){first=null;if(++ok==6)$('#win').textContent=`Cocok semua dalam ${mv} langkah! Merry Christmas, temanku 🎉`}
+if(a.querySelector('.b').textContent==b.querySelector('.b').textContent){first=null;if(++ok==6)$('#win').textContent=`Cocok semua dalam ${mv} langkah! Merry Christmas, ${nama} 🎉`}
 else{lock=true;setTimeout(()=>{a.classList.remove('f');b.classList.remove('f');first=null;lock=false},800)}})}
 $('#again').onclick=mem;mem();
